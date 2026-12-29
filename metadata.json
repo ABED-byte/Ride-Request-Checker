@@ -1,0 +1,6 @@
+{
+  "name": "Rapido Auto Filter (Android 16)",
+  "description": "End-to-end native Android Kotlin project for instant Rapido Captain auto-rickshaw order filtering and auto-accept on Motorola Edge 50 Fusion (Android 16).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

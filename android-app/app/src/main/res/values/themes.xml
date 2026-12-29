@@ -1,0 +1,8 @@
+<resources>
+    <style name="Theme.RapidoAutoAccept" parent="Theme.AppCompat.Light.NoActionBar">
+        <item name="colorPrimary">#111827</item>
+        <item name="colorPrimaryDark">#111827</item>
+        <item name="colorAccent">#D97706</item>
+        <item name="android:windowBackground">#F8FAFC</item>
+    </style>
+</resources>

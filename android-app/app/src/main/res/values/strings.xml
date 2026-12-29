@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Auto Ride Accepter</string>
+    <string name="accessibility_service_label">Auto Ride Accepter</string>
+    <string name="accessibility_service_description">Watches only the Rapido Captain app (com.rapido.rider) to read incoming ride requests and tap Accept instantly when your filters match. Does not read any other app.</string>
+</resources>
